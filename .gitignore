@@ -8,3 +8,5 @@ venv/
 *.pem
 dist/
 build/
+.venv/
+.claude/
